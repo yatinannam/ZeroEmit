@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-26T03:37:31Z",
+  "updatedAt": "2026-11-30T02:51:50Z",
   "elements": [
     {"type":"node","id":763446417,"lat":18.496101,"lon":73.8088593,"tags":{}},
     {"type":"node","id":1024717983,"lat":12.0010333,"lon":79.8100656,"tags":{"name":"Cycle Kiosk / E-Vehicle Recharge"}},
@@ -589,11 +589,17 @@
     {"type":"node","id":14401068295,"lat":11.1923587,"lon":76.9605416,"tags":{"name":"ather charging station","operator":"ather","opening_hours":"24/7"}},
     {"type":"node","id":14401068296,"lat":11.1924107,"lon":76.9604757,"tags":{"name":"ather charging station","operator":"ather","opening_hours":"24/7"}},
     {"type":"node","id":14401866602,"lat":10.1658887,"lon":76.3549352,"tags":{"name":"Wisdom car charging stations"}},
-    {"type":"node","id":14402261791,"lat":28.6937369,"lon":77.1510861,"tags":{"brand":"Honda"}},
+    {"type":"node","id":14402261791,"lat":28.6936905,"lon":77.1510681,"tags":{"brand":"Honda"}},
     {"type":"node","id":14409877305,"lat":9.0107085,"lon":76.8198964,"tags":{"operator":"HPCL","brand":"HPeCharge EV Charging Station"}},
     {"type":"node","id":14412209684,"lat":28.5718174,"lon":77.1723604,"tags":{}},
     {"type":"node","id":14412247701,"lat":28.5730881,"lon":77.1739863,"tags":{}},
     {"type":"node","id":14412247749,"lat":28.5731083,"lon":77.1739669,"tags":{}},
+    {"type":"node","id":14420016006,"lat":28.6944342,"lon":77.149045,"tags":{}},
+    {"type":"node","id":14420016040,"lat":28.6944133,"lon":77.1491197,"tags":{}},
+    {"type":"node","id":14423417728,"lat":19.786388,"lon":74.070314,"tags":{"name":"VDYUT Sinnar","operator":"VDYUT Energy","brand":"VDYUT","opening_hours":"24/7","socket:type2_combo":"4"}},
+    {"type":"node","id":14424451434,"lat":8.5431794,"lon":76.8911253,"tags":{}},
+    {"type":"node","id":14428888573,"lat":10.1590113,"lon":76.3583206,"tags":{"brand":"VE Charging Station"}},
+    {"type":"node","id":14429881801,"lat":9.5716254,"lon":76.5194854,"tags":{"name":"Zeon Charging Station","opening_hours":"24/7"}},
     {"type":"relation","id":20357586,"lat":12.9293344,"lon":77.7448798,"tags":{"operator":"Bolt Earth","brand":"Bolt Earth"}},
     {"type":"way","id":359699641,"lat":18.5912547,"lon":73.7488124,"tags":{}},
     {"type":"way","id":360242628,"lat":18.5882782,"lon":73.784882,"tags":{}},
@@ -642,6 +648,7 @@
     {"type":"way","id":1578144854,"lat":10.1718875,"lon":76.3732092,"tags":{"name":"KSEB Electric Vehicle Charging Station","operator":"KSEB"}},
     {"type":"way","id":1579175612,"lat":9.1296688,"lon":76.7107846,"tags":{"brand":"Vechaarge Ev Charging Station"}},
     {"type":"way","id":1583724494,"lat":8.9992519,"lon":76.7691422,"tags":{"operator":"KSEB","brand":"KSEB EV Charging Station"}},
-    {"type":"way","id":1583725570,"lat":8.9592266,"lon":76.8405828,"tags":{"operator":"ZEED4EV","brand":"ZEED4EV EV SUPERCHARGING STATION"}}
+    {"type":"way","id":1583725570,"lat":8.9592266,"lon":76.8405828,"tags":{"operator":"ZEED4EV","brand":"ZEED4EV EV SUPERCHARGING STATION"}},
+    {"type":"way","id":1585836445,"lat":10.0554592,"lon":76.3554424,"tags":{"name":"Public Electric Vehicle Charging Station","operator":"ANERT & KSUM"}}
   ]
 }
