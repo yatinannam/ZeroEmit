@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T00:34:33Z",
+  "updatedAt": "2026-12-24T01:33:57Z",
   "elements": [
     {"type":"node","id":763446417,"lat":18.496101,"lon":73.8088593,"tags":{}},
     {"type":"node","id":1024717983,"lat":12.0010333,"lon":79.8100656,"tags":{"name":"Cycle Kiosk / E-Vehicle Recharge"}},
@@ -414,7 +414,6 @@
     {"type":"node","id":13633628620,"lat":28.6915005,"lon":77.2092134,"tags":{"brand":"Ather"}},
     {"type":"node","id":13639965597,"lat":17.7000601,"lon":83.3029199,"tags":{"operator":"tata power","brand":"tata power"}},
     {"type":"node","id":13639989058,"lat":17.6935649,"lon":83.2922641,"tags":{}},
-    {"type":"node","id":13639995467,"lat":18.0801417,"lon":83.3855754,"tags":{"operator":"ather energy","brand":"ather"}},
     {"type":"node","id":13640015379,"lat":17.7106183,"lon":83.3011869,"tags":{"operator":"tata power","brand":"Tata power"}},
     {"type":"node","id":13640131586,"lat":18.0390176,"lon":83.4064333,"tags":{}},
     {"type":"node","id":13640131587,"lat":18.0390223,"lon":83.4064315,"tags":{"operator":"rama chandra agencies","brand":"statiq"}},
@@ -624,6 +623,11 @@
     {"type":"node","id":14498712293,"lat":28.5042385,"lon":77.1724454,"tags":{}},
     {"type":"node","id":14503052645,"lat":10.1685845,"lon":76.4347508,"tags":{"name":"GOEC EV Charging Station","brand":"goec"}},
     {"type":"node","id":14506082206,"lat":28.5658517,"lon":77.2489825,"tags":{"brand":"Baaz"}},
+    {"type":"node","id":14514566764,"lat":11.6184354,"lon":79.5377746,"tags":{"operator":"ElectriVa","socket:type2_combo":"2"}},
+    {"type":"node","id":14514577472,"lat":11.6029265,"lon":79.5094736,"tags":{"operator":"ElectriVa","socket:type2_combo":"2"}},
+    {"type":"node","id":14515921334,"lat":11.0507001,"lon":77.0590502,"tags":{"name":"Tesas EV - Coimbatore","operator":"Tesas Products Private Limited","brand":"Tesas","opening_hours":"24/7","socket:type2_combo":"2"}},
+    {"type":"node","id":14515923019,"lat":12.3253747,"lon":76.6342004,"tags":{"name":"Tesas EV - Gati Sakthi Office, Mysuru","operator":"Tesas Products Private Limited","brand":"Tesas","opening_hours":"24/7","socket:type2_combo":"1"}},
+    {"type":"node","id":14515938495,"lat":12.315448,"lon":76.647544,"tags":{"name":"Tesas EV - Mysore Divisional Office","operator":"Tesas Products Private Limited","brand":"Tesas","socket:type2_combo":"1"}},
     {"type":"relation","id":20357586,"lat":12.9293344,"lon":77.7448798,"tags":{"operator":"Bolt Earth","brand":"Bolt Earth"}},
     {"type":"way","id":359699641,"lat":18.5912547,"lon":73.7488124,"tags":{}},
     {"type":"way","id":360242628,"lat":18.5882782,"lon":73.784882,"tags":{}},
