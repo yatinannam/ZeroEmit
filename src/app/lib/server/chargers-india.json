@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T01:33:57Z",
+  "updatedAt": "2026-12-28T01:28:36Z",
   "elements": [
     {"type":"node","id":763446417,"lat":18.496101,"lon":73.8088593,"tags":{}},
     {"type":"node","id":1024717983,"lat":12.0010333,"lon":79.8100656,"tags":{"name":"Cycle Kiosk / E-Vehicle Recharge"}},
@@ -628,6 +628,13 @@
     {"type":"node","id":14515921334,"lat":11.0507001,"lon":77.0590502,"tags":{"name":"Tesas EV - Coimbatore","operator":"Tesas Products Private Limited","brand":"Tesas","opening_hours":"24/7","socket:type2_combo":"2"}},
     {"type":"node","id":14515923019,"lat":12.3253747,"lon":76.6342004,"tags":{"name":"Tesas EV - Gati Sakthi Office, Mysuru","operator":"Tesas Products Private Limited","brand":"Tesas","opening_hours":"24/7","socket:type2_combo":"1"}},
     {"type":"node","id":14515938495,"lat":12.315448,"lon":76.647544,"tags":{"name":"Tesas EV - Mysore Divisional Office","operator":"Tesas Products Private Limited","brand":"Tesas","socket:type2_combo":"1"}},
+    {"type":"node","id":14517404803,"lat":27.2145724,"lon":73.7659173,"tags":{"name":"Shree Shakti EV Charging Station - Xobolt","operator":"Xobolt","brand":"Xobolt"}},
+    {"type":"node","id":14520206039,"lat":19.1410852,"lon":72.8313988,"tags":{}},
+    {"type":"node","id":14522921919,"lat":9.4705793,"lon":76.3383486,"tags":{}},
+    {"type":"node","id":14524486001,"lat":10.9848445,"lon":76.4232366,"tags":{"name":"chargeMOD"}},
+    {"type":"node","id":14524795688,"lat":16.4182259,"lon":80.5616637,"tags":{"name":"SARVANI HYPER CHARGE","operator":"SARVANI HYPER CHARGE","opening_hours":"24/7","socket:type2_combo":"2"}},
+    {"type":"node","id":14524840294,"lat":28.5866227,"lon":77.259898,"tags":{}},
+    {"type":"node","id":14525835045,"lat":10.9462034,"lon":79.827049,"tags":{}},
     {"type":"relation","id":20357586,"lat":12.9293344,"lon":77.7448798,"tags":{"operator":"Bolt Earth","brand":"Bolt Earth"}},
     {"type":"way","id":359699641,"lat":18.5912547,"lon":73.7488124,"tags":{}},
     {"type":"way","id":360242628,"lat":18.5882782,"lon":73.784882,"tags":{}},
