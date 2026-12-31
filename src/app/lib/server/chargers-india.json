@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T01:28:36Z",
+  "updatedAt": "2026-12-31T01:45:48Z",
   "elements": [
     {"type":"node","id":763446417,"lat":18.496101,"lon":73.8088593,"tags":{}},
     {"type":"node","id":1024717983,"lat":12.0010333,"lon":79.8100656,"tags":{"name":"Cycle Kiosk / E-Vehicle Recharge"}},
@@ -635,6 +635,8 @@
     {"type":"node","id":14524795688,"lat":16.4182259,"lon":80.5616637,"tags":{"name":"SARVANI HYPER CHARGE","operator":"SARVANI HYPER CHARGE","opening_hours":"24/7","socket:type2_combo":"2"}},
     {"type":"node","id":14524840294,"lat":28.5866227,"lon":77.259898,"tags":{}},
     {"type":"node","id":14525835045,"lat":10.9462034,"lon":79.827049,"tags":{}},
+    {"type":"node","id":14534009829,"lat":18.0391265,"lon":83.1486757,"tags":{"operator":"HP"}},
+    {"type":"node","id":14534018522,"lat":18.0391265,"lon":83.1486757,"tags":{"operator":"HP"}},
     {"type":"relation","id":20357586,"lat":12.9293344,"lon":77.7448798,"tags":{"operator":"Bolt Earth","brand":"Bolt Earth"}},
     {"type":"way","id":359699641,"lat":18.5912547,"lon":73.7488124,"tags":{}},
     {"type":"way","id":360242628,"lat":18.5882782,"lon":73.784882,"tags":{}},
